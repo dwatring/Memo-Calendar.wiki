@@ -1,1 +1,1 @@
-Welcome to the Memo-Calendar wiki!
+Documentation available via [Javadoc](https://github.com/dwatring/Memo-Calendar/tree/master/doc)
